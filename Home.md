@@ -1,0 +1,4 @@
+# Hello everyone. I will share with you practical and successfully working schemes for scaling the companies you already have through messengers and chatbots. And if you are planning to create your own company, Great! I’ll tell you how to build a Sales Tunnel in less than a month , scale and become financially independent people! You will learn to BUILD a sales tunnel and become Tunnel Architects. Write, share experience and knowledge. leeloo.ai is a good elementary school for understanding the principles of scaling. After analyzing the databases e of this platform I will teach you what the founders of leeloo do not tell. I will reveal the Secret to all who live !!!
+## Ссылка
+https://www.youtube.com/watch?v=Aaz0kjnCGK0
+### https://youtu.be/_k6jsZFDa_w
